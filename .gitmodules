@@ -1,0 +1,3 @@
+[submodule "config-data"]
+	path = config-data
+	url = https://github.com/chalo2304/microservices-config-data.git
